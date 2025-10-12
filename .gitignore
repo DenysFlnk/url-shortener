@@ -2,3 +2,6 @@
 .git
 .env
 __pycache__
+
+#db related files
+short_url_db/*
